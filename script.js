@@ -9,7 +9,7 @@ const cardsEl = document.querySelector("#cards")
 function createCard(item) {
     const { breed, ownerEmail, isFriendly, age, photo, birthDate } = item
 
-    const imageUrl = cover
+    const imageUrl = photo
         ? `${BASE_URL}${photo.url}`
         : 'https://via.placeholder.com/300x200?text=No+image'
     
@@ -22,7 +22,7 @@ function createCard(item) {
             <img class="card__image" src="${imageUrl}"/>
             <div class="card__body">
                 <h2 class="card__title">${breed}</h2>
-                <p class="card__text">Владелец: ${ownerEmail}/p>
+                <p class="card__text">Владелец: ${ownerEmail}<br>День рождения: ${formattedDate}
                 <div class="card__footer">
                     <span class="card__price">Возраст: ${age}</span>
                     <span class="badge ${isFriendly ? 'badge--yes' : 'badge--no'}">
