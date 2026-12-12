@@ -16,7 +16,6 @@ function createCard(item) {
     const formattedDate = birthDate
         ? new Date(birthDate).toLocaleDateString('ru-RU')
         : 'Дата не указана'
-
     return `
         <article class="card">
             <img class="card__image" src="${imageUrl}"/>
